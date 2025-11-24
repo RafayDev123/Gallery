@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ece9e6, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.outer-wrapper {
+  text-align: center;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #2c2c2c;
+  letter-spacing: 1px;
+}
+
+.gallery-card {
+  width: 700px;
+  height: 500px;
+  position: relative;
+  border-radius: 20px;
+  background: #ffffff;
+  padding: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transition: 0.4s ease;
+}
+
+.gallery-card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 30px 50px rgba(0, 0, 0, 0.22);
+}
+
+#imgShow {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.navBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 50%;
+  background: #ffffffd3;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(4px);
+  color: #333;
+  font-size: 26px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.left {
+  left: -70px;
+}
+
+.right {
+  right: -70px;
+}
+
+.navBtn:hover {
+  background: #222;
+  color: #fff;
+  transform: translateY(-50%) scale(1.15);
+}
